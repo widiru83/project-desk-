@@ -1,6 +1,6 @@
 ================================================================================
 PROJECT DESK — PANDUAN PENGGUNA RESMI (USER GUIDE)
-Versi Aplikasi: 1.3.3 (Free & Full Edition — Tanpa Versi Pro/Premium)
+Versi Aplikasi: 1.3.4 (Free & Full Edition — Tanpa Versi Pro/Premium)
 Tanggal Rilis : 27 November 2026
 Pengembang    : Widiru Studio (Email: widi.raspito@outlook.com)
 Website Resmi : https://widiru83.github.io/project-desk-/
@@ -53,7 +53,7 @@ Prinsip Utama Project Desk:
 2. SPESIFIKASI MINIMUM PERANGKAT KERAS (DUA EDISI RESMI)
 ================================================================================
 
-Tersedia DUA PILIHAN EDISI RESMI pada rilis v1.2.5. Pengguna dapat memilih edisi
+Tersedia DUA PILIHAN EDISI RESMI pada rilis v1.3.4. Pengguna dapat memilih edisi
 yang paling sesuai dengan spesifikasi laptop dan kebutuhan kerja:
 
 +----------------------+------------------------------------+---------------------------------------+
@@ -79,7 +79,7 @@ yang paling sesuai dengan spesifikasi laptop dan kebutuhan kerja:
 ================================================================================
 3. CARA INSTALASI & MENJALANKAN FILE ZIP PORTABLE
 ================================================================================
-Format resmi rilis Project Desk v1.2.5 adalah Clean Portable ZIP (.zip).
+Format resmi rilis Project Desk v1.3.4 adalah Clean Portable ZIP (.zip).
 Format ini tidak menjalankan ekstraktor dinamis sementara ke folder %TEMP%,
 sehingga 100% bebas dari pemblokiran atau kecurigaan antivirus (Zero False Positive),
 tidak memerlukan hak akses Administrator, dan menjaga registri sistem tetap bersih.
@@ -87,8 +87,8 @@ tidak memerlukan hak akses Administrator, dan menjaga registri sistem tetap bers
 A. CARA MENJALANKAN DI WINDOWS (Windows 10 / 11 64-bit):
 -------------------------------------------------------
 1. Unduh salah satu paket ZIP dari GitHub Releases:
-   - Standar   : "Project.Desk-1.2.5-win.zip" (~105 MB)
-   - AI Copilot: "Project.Desk-1.2.5-AI-win.zip" (~1.3 GB)
+   - Standar   : "Project.Desk-1.3.4-win.zip" (~105 MB)
+   - AI Copilot: "Project.Desk-1.3.4-AI-win.zip" (~1.3 GB)
 2. Klik kanan pada file zip tersebut, pilih "Extract All..." (Ekstrak Semua).
    Pilih folder tujuan yang Anda inginkan (misalnya di "D:\Apps\ProjectDesk"
    atau langsung di dalam Flashdisk USB Anda).
@@ -105,8 +105,8 @@ A. CARA MENJALANKAN DI WINDOWS (Windows 10 / 11 64-bit):
 B. CARA MENJALANKAN DI MACOS (Apple Silicon M1 / M2 / M3 / M4 & Intel):
 ----------------------------------------------------------------------
 1. Unduh salah satu paket ZIP dari GitHub Releases:
-   - Standar   : "Project-Desk-1.2.5-arm64-mac.zip" (~118 MB)
-   - AI Copilot: "Project-Desk-1.2.5-AI-arm64-mac.zip" (~1.3 GB)
+   - Standar   : "Project-Desk-1.3.4-arm64-mac.zip" (~118 MB)
+   - AI Copilot: "Project-Desk-1.3.4-AI-arm64-mac.zip" (~1.3 GB)
 2. Klik ganda file zip untuk mengekstraknya di folder Downloads atau Applications.
 3. Catatan Pertama Kali (Apple Gatekeeper):
    Karena aplikasi didistribusikan langsung via GitHub tanpa langganan Apple Developer
@@ -127,7 +127,7 @@ Saat pertama kali membuka Project Desk:
 - Kredensial Bawaan Pabrik (Fresh Demo):
   Username: admin
   Password Default Awal: pmo2026password
-- KEAMANAN KETAT v1.2.5: Setelah Anda mengganti password baru, password default bawaan
+- KEAMANAN KETAT v1.3.4: Setelah Anda mengganti password baru, password default bawaan
   OTOMATIS DITOLAK secara permanen oleh sistem. Akun Anda dilindungi hashing PBKDF2 100.000 iterasi.
 - Reset Percobaan: Gagal memasukkan password 5 kali akan memicu penundaan (lockout) otomatis.
 
@@ -137,7 +137,7 @@ Saat pertama kali membuka Project Desk:
 Navigasi utama berada pada Sidebar sebelah kiri (dapat diciutkan/expand):
 - Portfolio Dashboard : Tampilan helikopter lintas proyek (multi-project).
 - Project Overview    : Ringkasan eksekutif kesehatan proyek aktif, Kurva S, & Finansial.
-- AI Copilot (Qwen)   : [BARU di v1.2.5] Asisten cerdas dua arah percakapan & auto-drafting.
+- AI Copilot (Qwen)   : [BARU di v1.3.4] Asisten cerdas dua arah percakapan & auto-drafting.
 - Work Breakdown (WBS): Pohon dekomposisi hierarkis ruang lingkup (100% Rule).
 - Gantt Timeline      : Visualisasi batang jadwal dan Critical Path Method (CPM).
 - S-Curve & EVM       : Grafik kumulatif Planned Value (PV) vs Earned Value (EV).
@@ -271,7 +271,7 @@ Navigasi utama berada pada Sidebar sebelah kiri (dapat diciutkan/expand):
 ================================================================================
 19. MODUL 14: PANDUAN LENGKAP QWEN AI COPILOT (EDISI COPILOT INTERAKTIF)
 ================================================================================
-Modul ini merupakan keunggulan utama pada Project Desk v1.2.5 AI Copilot Edition.
+Modul ini merupakan keunggulan utama pada Project Desk v1.3.4 AI Copilot Edition.
 Didukung model bahasa lokal **Qwen2.5-1.5B PMO**, Anda memiliki asisten PMO senior
 yang siap berdiskusi kapan saja secara cerdas:
 
@@ -345,7 +345,7 @@ Widiru Studio — Personal PMO Desktop Engineered for Complete Project Mastery.
 
 
 ================================================================================
-FITUR BARU v1.3.3 — CLOUD BACKUP, RESTORE LOKAL, & JIRA SYNC
+FITUR BARU v1.3.4 — CLOUD BACKUP, RESTORE LOKAL, & JIRA SYNC
 ================================================================================
 - 100% Gratis & Full Fitur: Tidak ada versi Pro atau Premium; semua fitur
   aktif penuh di Desktop (Windows/macOS/Linux), Chrome Extension, & Web Demo.

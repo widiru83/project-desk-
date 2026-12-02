@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Release Notes (v1.0.0 – v1.3.4) — Project Desk by Widiru Studio</title>
+<meta name="description" content="Catatan rilis teknis dan eksekutif Project Desk dari v1.0.0 hingga v1.3.4 untuk seluruh edisi: Web PWA, Chrome Extension, Desktop (3 OS), dan Server Enterprise.">
+<link rel="canonical" href="https://widiru83.github.io/project-desk-/release-notes.html">
+<link rel="icon" href="https://widiru83.github.io/project-desk-web/favicon.png">
+<script>
+try { const theme = localStorage.getItem('widiru-theme'); if (theme === 'white' || theme === 'black') document.documentElement.dataset.theme = theme; } catch {}
+</script>
+<style>
+:root{color-scheme:dark;--bg:#111111;--panel:#1b1b1b;--ink:#f6f3ed;--muted:#bcbab6;--line:#3c3b38;--accent:#ff9854;--orange:#ff812e;--ok:#34d399;--info:#60a5fa}
+:root[data-theme="white"]{color-scheme:light;--bg:#fff;--panel:#f7f6f3;--ink:#191919;--muted:#565656;--line:#d8d5cf;--accent:#ad4000;--ok:#047857;--info:#1d4ed8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-underline-offset:4px}a:hover{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.wrap{width:min(1060px,calc(100% - 40px));margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:24px 0;border-bottom:1px solid var(--line)}
+.brand{font-size:20px;font-weight:750;text-decoration:none;letter-spacing:-.7px}.brand span{color:var(--accent)}
+nav{display:flex;align-items:center;flex-wrap:wrap;gap:18px;font-size:14px}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);border-radius:6px;padding:6px 12px;background:var(--panel);color:var(--ink)}
+.hero{padding:64px 0 40px;border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--accent);font:600 13px/1.6 ui-monospace,monospace;margin:0}
+h1{font:normal clamp(36px,6vw,60px)/1.08 Georgia,serif;letter-spacing:-1.8px;margin:14px 0 18px}
+.intro{font-size:18px;max-width:70ch;color:var(--muted);margin:0}
+.toc{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.pill{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--panel);font:600 13px/1.4 ui-monospace,monospace;text-decoration:none}
+.pill:hover{border-color:var(--accent)}
+.release{padding:42px 0;border-bottom:1px solid var(--line);scroll-margin-top:20px}
+.rel-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:18px}
+.rel-head h2{font:normal 32px/1.2 Georgia,serif;margin:0}
+.rel-tag{font:600 12px/1.4 ui-monospace,monospace;color:var(--accent);border:1px solid var(--line);background:var(--panel);padding:4px 10px;border-radius:6px}
+.exec{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:8px;padding:18px 22px;margin-bottom:22px}
+.exec strong{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin-bottom:6px}
+.exec p{margin:0;color:var(--ink);font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px}
+.box h3{margin:0 0 10px;font-size:16px;color:var(--ink)}
+.box ul{margin:0;padding-left:18px;color:var(--muted);font-size:14px}
+.box li{margin:6px 0}
+code{font:13px/1.5 ui-monospace,monospace;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:1px 6px;color:var(--ink)}
+footer{padding:32px 0 48px;font-size:13px;color:var(--muted)}
+@media(max-width:760px){.cols{grid-template-columns:1fr}h1{letter-spacing:-1px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="brand" href="https://widiru83.github.io/project-desk-/">Project Desk<span>.</span></a>
+  <nav aria-label="Navigasi">
+    <a href="https://widiru83.github.io/project-desk-/">Halaman Unduhan</a>
+    <a href="https://widiru83.github.io/project-desk-web/">Web Edition</a>
+    <a href="https://chromewebstore.google.com/detail/fjcpjpepgojokomlmgfnakkgmkmibclp" target="_blank" rel="noopener">Chrome Extension</a>
+    <a href="https://github.com/widiru83/project-desk-/releases/tag/v1.3.4" target="_blank" rel="noopener">GitHub Releases</a>
+    <button id="theme" type="button" aria-label="Ganti tema" hidden>Tema</button>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">EXECUTIVE &amp; TECHNICAL RELEASE NOTES · v1.0.0 — v1.3.4</p>
+    <h1>Evolusi Project Desk di Seluruh Platform.</h1>
+    <p class="intro">Dokumentasi perjalanan produk dari arsitektur desktop offline-first hingga ekosistem lintas platform: <strong>Web PWA</strong>, <strong>Chrome Extension</strong>, <strong>Desktop App (Windows, macOS, Linux)</strong>, dan <strong>Server Enterprise</strong>.</p>
+    <div class="toc">
+      <a class="pill" href="#v1-3-4">v1.3.4 (Latest)</a>
+      <a class="pill" href="#v1-3-0">v1.3.0 – v1.3.3</a>
+      <a class="pill" href="#v1-2-0">v1.2.0 – v1.2.4</a>
+      <a class="pill" href="#v1-1-0">v1.1.0</a>
+      <a class="pill" href="#v1-0-0">v1.0.0 (Foundation)</a>
+    </div>
+  </section>
+
+  <!-- v1.3.4 -->
+  <article id="v1-3-4" class="release">
+    <div class="rel-head">
+      <h2>v1.3.4 — Unified Multi-Platform AI, Stakeholder Matrix &amp; Enterprise RBAC</h2>
+      <span class="rel-tag">Desember 2026 · Current Production Release</span>
+    </div>
+    <div class="exec">
+      <strong>Ringkasan Eksekutif</strong>
+      <p>Rilis v1.3.4 menyatukan seluruh lini produk Project Desk dalam satu standar pengalaman: kecerdasan buatan fleksibel (Built-in PMO Engine, Local Ollama/vLLM, hingga External API BYOK opsional), manajemen Stakeholder lintas-backend lengkap dengan Power-Interest Matrix, pemolesan UI/UX Web PWA, serta tata kelola Server Enterprise multi-user dengan kontrol akses granular.</p>
+    </div>
+    <div class="cols">
+      <div class="box">
+        <h3>Web PWA &amp; Chrome Extension</h3>
+        <ul>
+          <li><strong>AI Fleksibel (Opt-In):</strong> Default tetap <em>Built-in PMO Engine</em> (0 panggilan jaringan saat boot), kini dilengkapi opsi <strong>+ Add AI / API</strong> untuk External API (OpenAI-compatible, Gemini, Claude) dan Localhost Ollama dengan isolasi API key lokal.</li>
+          <li><strong>Landing Page &amp; Restore Terfokus:</strong> Modal Restore Backup khusus (Local JSON/Portable &amp; Google Drive), tombol <em>Open Existing Project</em> untuk pengguna berulang, dan pelacakan adopsi lintas edisi otomatis.</li>
+          <li><strong>UI/UX &amp; Aksesibilitas:</strong> Pemolesan <code>WorkspaceHome</code>, <code>CompactWebHeader</code>, <code>WebWorkspaceNavigation</code>, <code>WebReportCenter</code>, tema terang <em>Soft Paper</em>, dan 122 skenario uji Playwright + Axe.</li>
+          <li><strong>Chrome Extension v1.3.4:</strong> Pembaruan panduan teknis Jira API Token &amp; Bounded JQL (<code>updated &gt;= -90d</code>), izin host opsional untuk API/Ollama, serta Google Drive OAuth terintegrasi.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Desktop (3 OS) &amp; Server Enterprise</h3>
+        <ul>
+          <li><strong>Desktop (Windows, macOS, Linux):</strong> IPC proxy khusus untuk Local Ollama &amp; External API tanpa hambatan CORS browser, paket portabel <code>.zip</code> lintas 3 OS beserta panduan instalasi per sistem operasi.</li>
+          <li><strong>Server Enterprise Edition:</strong> Penyimpanan terpusat PostgreSQL dengan <em>Real-Time SSE Sync</em>, otentikasi JWT, serta RBAC kustom (<code>ADMIN</code>, <code>MEMBER</code>, <code>VIEWER</code>, <code>canManageBudget</code>, <code>allowedMenus</code>, <code>readOnly</code>).</li>
+          <li><strong>Enterprise AI Gateway:</strong> Dukungan koneksi ke Ollama/vLLM on-premise maupun External AI Gateway dengan API key tersimpan aman di sisi server serta guard finansial berbasis role.</li>
+          <li><strong>Modul Stakeholders Lintas Backend:</strong> Register stakeholder terhubung langsung ke WBS, Risiko, Change Request, Dokumen, dan Objektif di Web, Desktop, dan Server Enterprise.</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <!-- v1.3.0 - v1.3.3 -->
+  <article id="v1-3-0" class="release">
+    <div class="rel-head">
+      <h2>v1.3.0 – v1.3.3 — Ekosistem Web PWA, Chrome Extension &amp; Multi-POV Workspace</h2>
+      <span class="rel-tag">November 2026 · Cross-Platform Expansion</span>
+    </div>
+    <div class="exec">
+      <strong>Ringkasan Eksekutif</strong>
+      <p>Memperluas jangkauan Project Desk dari aplikasi desktop menjadi platform produktivitas yang dapat diakses langsung di browser (Web PWA &amp; Chrome Extension) tanpa kehilangan kedaulatan data lokal, sekaligus memperkenalkan perspektif kerja adaptif (PMO, Agile/Scrum, Product, Operations).</p>
+    </div>
+    <div class="cols">
+      <div class="box">
+        <h3>Arsitektur Web &amp; Extension</h3>
+        <ul>
+          <li><strong>Web PWA Offline-First:</strong> Penyimpanan IndexedDB berkapasitas tinggi dengan Web Worker untuk impor, laporan Excel/CSV, dan kalkulasi jadwal tanpa membekukan UI.</li>
+          <li><strong>Google Drive Auto-Backup:</strong> Sinkronisasi snapshot terenkripsi/tervalidasi SHA-256 ke Google Drive (by action, berkala, maupun manual) untuk Web, Extension, dan Desktop.</li>
+          <li><strong>Jira Cloud Auto-Sync:</strong> Integrasi langsung dari Chrome Extension ke Atlassian REST API v3 untuk menarik isu Jira ke WBS secara otomatis.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Fitur PMO &amp; Produktivitas Baru</h3>
+        <ul>
+          <li><strong>Workspace POV &amp; Customizer:</strong> Pengguna dapat beralih fokus antara mode <em>PMO / Waterfall</em>, <em>Scrum / Agile</em> (Sprint &amp; RICE), <em>Product</em>, dan <em>Operations / Daily</em>.</li>
+          <li><strong>Offline Voice-to-MoM:</strong> Transkripsi rapat offline langsung di perangkat menggunakan model Whisper lokal serta ekstraksi action item langsung ke WBS.</li>
+          <li><strong>Spotlight Search (⌘K) &amp; Manual Offline:</strong> Pencarian instan lintas data proyek, shortcut, dan panduan interaktif dwibahasa (ID/EN).</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <!-- v1.2.0 - v1.2.4 -->
+  <article id="v1-2-0" class="release">
+    <div class="rel-head">
+      <h2>v1.2.0 – v1.2.4 — AI Copilot On-Device, Cost Engine &amp; Service Desk SLA</h2>
+      <span class="rel-tag">2026 · Intelligence &amp; Operations Maturity</span>
+    </div>
+    <div class="exec">
+      <strong>Ringkasan Eksekutif</strong>
+      <p>Mengubah Project Desk menjadi suite manajemen proyek dan operasional menyeluruh dengan menggabungkan Earned Value Management (EVM), pengelolaan anggaran &amp; komitmen biaya, serta asisten AI lokal yang beroperasi 100% offline tanpa kebocoran data.</p>
+    </div>
+    <div class="cols">
+      <div class="box">
+        <h3>AI Copilot &amp; Analitik</h3>
+        <ul>
+          <li><strong>Built-in PMO Copilot:</strong> Engine deterministik yang membaca seluruh konteks WBS, CPI/SPI, risiko, dan log aktivitas untuk menghasilkan ringkasan eksekutif, simulasi keterlambatan, dan draf komunikasi.</li>
+          <li><strong>S-Curve Effort-Weighted &amp; EVM:</strong> Kalkulasi otomatis <code>PV</code>, <code>EV</code>, <code>AC</code>, <code>CPI</code>, <code>SPI</code>, dan tabel rekonsiliasi mingguan.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Operasional &amp; Tata Kelola</h3>
+        <ul>
+          <li><strong>Cost &amp; Commitment Engine:</strong> Pelacakan Budget Baseline, Incurred Cost, Commitment, Forecast, dan EAC dengan proteksi soft-delete.</li>
+          <li><strong>Service Desk &amp; SLA Engine:</strong> Kanban 7 status, timer kerja, dan kalkulasi SLA multi-zona waktu dengan penggabungan interval jeda otomatis.</li>
+          <li><strong>Asset &amp; License Tracking:</strong> Pemantauan masa berlaku lisensi perangkat lunak dan kewajiban kepatuhan proyek.</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <!-- v1.1.0 -->
+  <article id="v1-1-0" class="release">
+    <div class="rel-head">
+      <h2>v1.1.0 — Critical Path Method, Risk Register &amp; Change Control</h2>
+      <span class="rel-tag">2026 · Governance &amp; Scheduling Engine</span>
+    </div>
+    <div class="exec">
+      <strong>Ringkasan Eksekutif</strong>
+      <p>Menghadirkan mesin penjadwalan berstandar PMBOK yang mampu mendeteksi jalur kritis, mencegah ketergantungan melingkar, serta menstandarkan tata kelola perubahan ruang lingkup dan risiko proyek.</p>
+    </div>
+    <div class="cols">
+      <div class="box">
+        <h3>Penjadwalan Deterministik</h3>
+        <ul>
+          <li><strong>Gantt Chart &amp; CPM:</strong> Topological sort, Forward/Backward pass (ES, EF, LS, LF, Total Float, Free Float), dan deteksi siklus dependensi (<code>A → B → C → A</code>).</li>
+          <li><strong>Roll-up Anti Double-Counting:</strong> Progress dan durasi summary task dihitung murni dari leaf tasks berdasarkan kalender hari kerja inklusif.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Governance &amp; Portability</h3>
+        <ul>
+          <li><strong>Risk Register &amp; Change Requests:</strong> Matriks risiko 1–25, perhitungan EMV, serta alur persetujuan Change Control Board (CCB).</li>
+          <li><strong>Smart Importer &amp; Export:</strong> Impor Excel/CSV/MS Project serta ekspor CSV aman dengan sanitasi formula injection (RFC-4180).</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <!-- v1.0.0 -->
+  <article id="v1-0-0" class="release">
+    <div class="rel-head">
+      <h2>v1.0.0 — Fondasi Personal PMO Offline-First</h2>
+      <span class="rel-tag">Initial Release · Desktop Core</span>
+    </div>
+    <div class="exec">
+      <strong>Ringkasan Eksekutif</strong>
+      <p>Peluncuran perdana Project Desk sebagai aplikasi manajemen proyek lokal yang menjamin kedaulatan data mutlak: seluruh proyek, WBS, dan portofolio berjalan 100% mandiri di perangkat pengguna tanpa ketergantungan server eksternal.</p>
+    </div>
+    <div class="cols">
+      <div class="box">
+        <h3>Fondasi Arsitektur</h3>
+        <ul>
+          <li><strong>Desktop Engine:</strong> Dibangun di atas arsitektur lintas-platform (Windows, macOS, Linux) dengan database relasional SQLite native (WAL mode, anti-corrupt).</li>
+          <li><strong>Keamanan Lokal:</strong> Autentikasi akun lokal PBKDF2 dan isolasi workspace proyek penuh.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Modul Inti</h3>
+        <ul>
+          <li><strong>Portfolio &amp; Project Overview:</strong> Ringkasan status multi-proyek dan progres fisik terpusat.</li>
+          <li><strong>Hierarchical WBS:</strong> Penomoran otomatis <code>1.1.1</code>, alokasi resource, dan log aktivitas terpadu.</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer>
+  © 2026 Widiru Studio · <a href="https://widiru83.github.io/">Widi Raspito Utomo</a> ·
+  <a href="https://widiru83.github.io/project-desk-/">Kembali ke Halaman Unduhan</a>
+</footer>
+</div>
+
+<script>
+const themeButton = document.getElementById('theme');
+function showTheme() {
+  const light = document.documentElement.dataset.theme === 'white';
+  themeButton.textContent = light ? 'Black' : 'White';
+  themeButton.setAttribute('aria-label', light ? 'Gunakan tema Black' : 'Gunakan tema White');
+}
+themeButton.addEventListener('click', () => {
+  const theme = document.documentElement.dataset.theme === 'white' ? 'black' : 'white';
+  document.documentElement.dataset.theme = theme;
+  try { localStorage.setItem('widiru-theme', theme); } catch {}
+  showTheme();
+});
+showTheme();
+themeButton.hidden = false;
+</script>
+</body>
+</html>

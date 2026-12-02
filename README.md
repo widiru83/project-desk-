@@ -1,13 +1,14 @@
 # Project Desk (WIDIRU STUDIO)
 
 **Personal PMO Suite: Implementation, Operations & Business Value (100% Gratis & Full Fitur — Tanpa Versi Pro/Premium)**  
-*Versi:* **1.3.3** (27 November 2026) | *Standar:* PMBOK Guide 6th Edition Fully Compliant  
-*Platform:* **Desktop (Windows, macOS, Linux)** · **Chrome Extension v1.3.3** · **Web Demo**
+*Versi:* **1.3.4** (2 Desember 2026) | *Standar:* PMBOK Guide 6th Edition Fully Compliant  
+*Platform:* **Desktop (Windows, macOS, Linux)** · **Chrome Extension v1.3.4** · **Web PWA** · **Server Enterprise**
 
 - 🌐 **Project Desk Web Edition:** https://widiru83.github.io/project-desk-web/
 - 📥 **Halaman Unduhan Desktop:** https://widiru83.github.io/project-desk-/
+- 📋 **Release Notes Lengkap (v1.0.0 – v1.3.4):** https://widiru83.github.io/project-desk-/release-notes.html
 - 🧩 **Chrome Web Store:** https://chromewebstore.google.com/detail/fjcpjpepgojokomlmgfnakkgmkmibclp
-- 📄 **Catatan Rilis v1.3.3:** [RELEASE_NOTES_v1.3.3.txt](./RELEASE_NOTES_v1.3.3.txt) · **Panduan Pengguna:** [USER_GUIDE.txt](./USER_GUIDE.txt)
+- 📄 **Markdown Release Notes:** [RELEASE_NOTES.md](./RELEASE_NOTES.md) · **Panduan Pengguna:** [USER_GUIDE.txt](./USER_GUIDE.txt)
 
 Aplikasi desktop personal PMO & operasional modern berbasis **Electron + React 19 + TypeScript + Native SQLite (`better-sqlite3`) + Tailwind CSS v4**. Dilengkapi asisten cerdas lokal **Qwen2.5-1.5B PMO**, dirancang khusus untuk project manager, engineering lead, dan konsultan independen yang membutuhkan sistem perencanaan jadwal, pelacakan operasional, manajemen biaya, realisasi manfaat bisnis, dan kepatuhan aset dalam satu aplikasi mandiri yang 100% offline-first tanpa ketergantungan server atau biaya langganan.
 
@@ -15,33 +16,33 @@ Aplikasi desktop personal PMO & operasional modern berbasis **Electron + React 1
 
 ## 🌐 Coba Langsung di Web (Interactive Web Demo — Bebas Login)
 
-Ingin mencoba seluruh fitur Project Desk v1.2.5 langsung di browser Anda tanpa perlu instalasi atau registrasi akun?  
-👉 **[Buka Pratinjau Interaktif Web Demo](https://widiru83.github.io/project-desk-demo/)**
+Ingin mencoba seluruh fitur Project Desk v1.3.4 langsung di browser Anda tanpa perlu instalasi atau registrasi akun?  
+👉 **[Buka Pratinjau Interaktif Web Demo](https://widiru83.github.io/project-desk-web/)**
 - ✨ **Zero Friction:** Tanpa login, langsung jelajahi Dashboard Portofolio, Gantt Chart CPM, Kurva S, WBS, Risiko, Biaya, dan Qwen AI Copilot.
 - 🔒 **Data Sovereignty:** Data tersimpan mandiri di `localStorage` peramban lokal Anda.
 - 🔄 **1-Click Reset:** Tersedia tombol Reset Demo jika ingin mengembalikan data ke kondisi awal kapan saja.
 
 ---
 
-## 📥 Unduh Rilis Resmi v1.2.5 (Dua Edisi Resmi)
+## 📥 Unduh Rilis Resmi v1.3.4 (Dua Edisi Resmi)
 
-Aplikasi Project Desk v1.2.5 didistribusikan secara resmi dalam format **Clean Portable `.ZIP`** untuk menjamin **100% bebas dari deteksi palsu (*zero false positive*) antivirus**, tidak memerlukan instalasi administrator, dan seluruh database lokal tersimpan mandiri.
+Aplikasi Project Desk v1.3.4 didistribusikan secara resmi dalam format **Clean Portable `.ZIP`** untuk menjamin **100% bebas dari deteksi palsu (*zero false positive*) antivirus**, tidak memerlukan instalasi administrator, dan seluruh database lokal tersimpan mandiri.
 
 ### 📦 1. Berkas Aplikasi — Edisi Standar (Super Ringan & Cepat):
 *Cocok untuk laptop kantor standar (RAM 4 GB – 8 GB). Dilengkapi Heuristic AI PMBOK 1-klik yang super cepat.*
 | Sistem Operasi | Arsitektur | Tautan Unduhan Langsung (GitHub Release) | Ukuran |
 |---|---|---|---|
-| **Windows 10 / 11** | **x64** | [⬇️ Unduh `Project.Desk-1.2.5-win.zip`](https://github.com/widiru83/project-desk-/releases/download/v1.2.5/Project.Desk-1.2.5-win.zip) | ~115 MB |
-| **macOS 12+ (Apple Silicon)** | **arm64 (M1/M2/M3/M4)** | [⬇️ Unduh `Project-Desk-1.2.5-arm64-mac.zip`](https://github.com/widiru83/project-desk-/releases/download/v1.2.5/Project-Desk-1.2.5-arm64-mac.zip) | ~99 MB |
-| **Linux (Ubuntu, Debian, Fedora)** | **x64** | [⬇️ Unduh `Project-Desk-1.2.5-linux-x64.zip`](https://github.com/widiru83/project-desk-/releases/download/v1.2.5/Project-Desk-1.2.5-linux-x64.zip) | ~105 MB |
+| **Windows 10 / 11** | **x64** | [⬇️ Unduh `Project.Desk-1.3.4-win.zip`](https://github.com/widiru83/project-desk-/releases/download/v1.3.4/Project.Desk-1.3.4-win.zip) | ~115 MB |
+| **macOS 12+ (Apple Silicon)** | **arm64 (M1/M2/M3/M4)** | [⬇️ Unduh `Project-Desk-1.3.4-arm64-mac.zip`](https://github.com/widiru83/project-desk-/releases/download/v1.3.4/Project-Desk-1.3.4-arm64-mac.zip) | ~99 MB |
+| **Linux (Ubuntu, Debian, Fedora)** | **x64** | [⬇️ Unduh `Project-Desk-1.3.4-linux-x64.zip`](https://github.com/widiru83/project-desk-/releases/download/v1.3.4/Project-Desk-1.3.4-linux-x64.zip) | ~105 MB |
 
 ### 🧠 2. Berkas Aplikasi — Edisi AI Copilot (Qwen2.5-1.5B PMO):
 *Dilengkapi asisten percakapan interaktif dua arah, draf email resmi, dan dekomposisi WBS instan 100% offline (Disarankan RAM 8 GB – 16 GB).*
 | Sistem Operasi | Arsitektur | Tautan Unduhan Langsung (GitHub Release) | Ukuran |
 |---|---|---|---|
-| **Windows 10 / 11** | **x64** | [⬇️ Unduh `Project.Desk-1.2.5-AI-win.zip`](https://github.com/widiru83/project-desk-/releases/download/v1.2.5/Project.Desk-1.2.5-AI-win.zip) | ~1.3 GB |
-| **macOS 12+ (Apple Silicon)** | **arm64 (M1/M2/M3/M4)** | [⬇️ Unduh `Project-Desk-1.2.5-AI-arm64-mac.zip`](https://github.com/widiru83/project-desk-/releases/download/v1.2.5/Project-Desk-1.2.5-AI-arm64-mac.zip) | ~1.3 GB |
-| **Linux (Ubuntu, Debian, Fedora)** | **x64** | [⬇️ Unduh `Project-Desk-1.2.5-AI-linux-x64.zip`](https://github.com/widiru83/project-desk-/releases/download/v1.2.5/Project-Desk-1.2.5-AI-linux-x64.zip) | ~1.3 GB |
+| **Windows 10 / 11** | **x64** | [⬇️ Unduh `Project.Desk-1.3.4-AI-win.zip`](https://github.com/widiru83/project-desk-/releases/download/v1.3.4/Project.Desk-1.3.4-AI-win.zip) | ~1.3 GB |
+| **macOS 12+ (Apple Silicon)** | **arm64 (M1/M2/M3/M4)** | [⬇️ Unduh `Project-Desk-1.3.4-AI-arm64-mac.zip`](https://github.com/widiru83/project-desk-/releases/download/v1.3.4/Project-Desk-1.3.4-AI-arm64-mac.zip) | ~1.3 GB |
+| **Linux (Ubuntu, Debian, Fedora)** | **x64** | [⬇️ Unduh `Project-Desk-1.3.4-AI-linux-x64.zip`](https://github.com/widiru83/project-desk-/releases/download/v1.3.4/Project-Desk-1.3.4-AI-linux-x64.zip) | ~1.3 GB |
 
 ### 💻 Tabel Spesifikasi Minimum Hardware:
 | Parameter | Standard Edition | AI Copilot Edition (Qwen) |
@@ -54,9 +55,9 @@ Aplikasi Project Desk v1.2.5 didistribusikan secara resmi dalam format **Clean P
 ### 📄 Berkas Panduan & Laporan Resmi (Plain Text `.txt`):
 | Dokumen | Deskripsi | Tautan Unduhan Langsung |
 |---|---|---|
-| **User Guide (Panduan Pengguna)** | Panduan teknis lengkap 14 modul, spesifikasi minimum, & panduan Copilot | [📄 Unduh `USER_GUIDE.txt`](https://github.com/widiru83/project-desk-/releases/download/v1.2.5/USER_GUIDE.txt) |
-| **Release Notes v1.2.5** | Catatan evolusi, perbandingan dua edisi, changelog, dan fitur baru | [📄 Unduh `RELEASE_NOTES_v1.2.5.txt`](https://github.com/widiru83/project-desk-/releases/download/v1.2.5/RELEASE_NOTES_v1.2.5.txt) |
-| **SIT Test Results v1.2.5** | Laporan resmi hasil uji integrasi sistem (57 skenario, 100% LULUS) | [📄 Unduh `SIT_TEST_RESULTS_v1.2.5.txt`](https://github.com/widiru83/project-desk-/releases/download/v1.2.5/SIT_TEST_RESULTS_v1.2.5.txt) |
+| **User Guide (Panduan Pengguna)** | Panduan teknis lengkap 14 modul, spesifikasi minimum, & panduan Copilot | [📄 Unduh `USER_GUIDE.txt`](https://github.com/widiru83/project-desk-/releases/download/v1.3.4/USER_GUIDE.txt) |
+| **Release Notes v1.3.4** | Catatan evolusi, perbandingan dua edisi, changelog, dan fitur baru | [📄 Unduh `RELEASE_NOTES.md`](https://github.com/widiru83/project-desk-/releases/download/v1.3.4/RELEASE_NOTES.md) |
+| **SIT Test Results v1.3.4** | Laporan resmi hasil uji integrasi sistem (57 skenario, 100% LULUS) | [📄 Unduh `release-notes.html`](https://github.com/widiru83/project-desk-/releases/download/v1.3.4/release-notes.html) |
 
 ---
 
@@ -115,7 +116,7 @@ Aplikasi Project Desk v1.2.5 didistribusikan secara resmi dalam format **Clean P
 | **macOS 12+ (Apple Silicon)** | **arm64 (M1/M2/M3/M4)** | **TERUJI & TERVERIFIKASI** | **Clean Portable `.zip`** (Ekstrak `.app`, native SQLite, performa M-Series) |
 | **Linux (Ubuntu, Debian, Fedora)** | **x64** | **TERUJI & TERVERIFIKASI** | **Clean Portable `.zip`** (Standalone binary, portable) |
 
-> *Catatan Keamanan & Portabilitas:* **Format Clean Portable `.ZIP`** adalah opsi distribusi resmi tunggal yang digunakan mulai v1.2.5. Berbeda dengan installer `.exe` atau `.dmg` yang sering memicu deteksi palsu (*false positive*) atau peringatan keamanan dari antivirus Windows Defender dan Apple Gatekeeper, berkas `.zip` tidak melakukan modifikasi registry atau dekompresi runtime berbahaya. Seluruh data aplikasi tersimpan aman dan terisolasi di perangkat lokal Anda.
+> *Catatan Keamanan & Portabilitas:* **Format Clean Portable `.ZIP`** adalah opsi distribusi resmi tunggal yang digunakan mulai v1.3.4. Berbeda dengan installer `.exe` atau `.dmg` yang sering memicu deteksi palsu (*false positive*) atau peringatan keamanan dari antivirus Windows Defender dan Apple Gatekeeper, berkas `.zip` tidak melakukan modifikasi registry atau dekompresi runtime berbahaya. Seluruh data aplikasi tersimpan aman dan terisolasi di perangkat lokal Anda.
 
 ---
 
@@ -124,9 +125,9 @@ Aplikasi Project Desk v1.2.5 didistribusikan secara resmi dalam format **Clean P
 ### 1. Panduan Pengguna Windows (Windows 10 / 11)
 
 1. **Unduh Berkas:**
-   Unduh [`Project.Desk-1.2.5-win.zip`](https://github.com/widiru83/project-desk-/releases/download/v1.2.5/Project.Desk-1.2.5-win.zip) dari [Halaman Rilis GitHub](https://github.com/widiru83/project-desk-/releases).
+   Unduh [`Project.Desk-1.3.4-win.zip`](https://github.com/widiru83/project-desk-/releases/download/v1.3.4/Project.Desk-1.3.4-win.zip) dari [Halaman Rilis GitHub](https://github.com/widiru83/project-desk-/releases).
 2. **Ekstrak Berkas ZIP:**
-   - Klik kanan pada file `Project.Desk-1.2.5-win.zip`.
+   - Klik kanan pada file `Project.Desk-1.3.4-win.zip`.
    - Pilih menu **Extract All...** (Ekstrak Semua).
    - Tentukan folder tujuan (misalnya di `D:\Apps\Project Desk` atau `C:\Project Desk`, atau langsung di dalam USB Flashdisk).
    - Klik tombol **Extract**.
@@ -145,9 +146,9 @@ Aplikasi Project Desk v1.2.5 didistribusikan secara resmi dalam format **Clean P
 ### 2. Panduan Pengguna macOS (Apple Silicon M1/M2/M3/M4)
 
 1. **Unduh Berkas:**
-   Unduh [`Project-Desk-1.2.5-arm64-mac.zip`](https://github.com/widiru83/project-desk-/releases/download/v1.2.5/Project-Desk-1.2.5-arm64-mac.zip) dari [Halaman Rilis GitHub](https://github.com/widiru83/project-desk-/releases).
+   Unduh [`Project-Desk-1.3.4-arm64-mac.zip`](https://github.com/widiru83/project-desk-/releases/download/v1.3.4/Project-Desk-1.3.4-arm64-mac.zip) dari [Halaman Rilis GitHub](https://github.com/widiru83/project-desk-/releases).
 2. **Ekstrak Berkas ZIP:**
-   - Klik dua kali (double-click) pada file `Project-Desk-1.2.5-arm64-mac.zip` di Finder.
+   - Klik dua kali (double-click) pada file `Project-Desk-1.3.4-arm64-mac.zip` di Finder.
    - Aplikasi pengarsip bawaan macOS (*Archive Utility*) akan mengekstrak file menjadi bundel aplikasi bernama **`Project Desk.app`**.
 3. **Pindahkan ke Folder Applications:**
    - Geser (*drag and drop*) file **`Project Desk.app`** ke dalam folder **`/Applications`** (Aplikasi).
@@ -177,10 +178,10 @@ Aplikasi Project Desk v1.2.5 didistribusikan secara resmi dalam format **Clean P
 ### 3. Panduan Pengguna Linux (Ubuntu, Debian, Fedora x64)
 
 1. **Unduh Berkas:**
-   Unduh [`Project-Desk-1.2.5-linux-x64.zip`](https://github.com/widiru83/project-desk-/releases/download/v1.2.5/Project-Desk-1.2.5-linux-x64.zip).
+   Unduh [`Project-Desk-1.3.4-linux-x64.zip`](https://github.com/widiru83/project-desk-/releases/download/v1.3.4/Project-Desk-1.3.4-linux-x64.zip).
 2. **Ekstrak & Jalankan:**
    ```bash
-   unzip Project-Desk-1.2.5-linux-x64.zip -d ~/project-desk
+   unzip Project-Desk-1.3.4-linux-x64.zip -d ~/project-desk
    cd ~/project-desk
    chmod +x project-desk
    ./project-desk
@@ -202,9 +203,9 @@ Bila Anda ingin membuat salinan cadangan (*backup*) manual atau memindahkan data
 
 ## 📚 Dokumentasi & Laporan Pengujian Resmi
 Dokumen resmi berikut tersedia dalam format plain text (`.txt`) dan dapat diunduh langsung:
-- [📄 Panduan Pengguna Lengkap (`USER_GUIDE.txt`)](https://github.com/widiru83/project-desk-/releases/download/v1.2.5/USER_GUIDE.txt) — Panduan teknis lengkap 14 modul, spesifikasi hardware, dan panduan Copilot.
-- [📄 Catatan Rilis & Changelog (`RELEASE_NOTES_v1.2.5.txt`)](https://github.com/widiru83/project-desk-/releases/download/v1.2.5/RELEASE_NOTES_v1.2.5.txt) — Catatan rilis resmi v1.2.5, matriks fitur, dan detail arsitektur offline.
-- [📄 Laporan Uji Integrasi Sistem (`SIT_TEST_RESULTS_v1.2.5.txt`)](https://github.com/widiru83/project-desk-/releases/download/v1.2.5/SIT_TEST_RESULTS_v1.2.5.txt) — Laporan resmi pengujian integrasi sistem (57 skenario uji, 100% LULUS).
+- [📄 Panduan Pengguna Lengkap (`USER_GUIDE.txt`)](https://github.com/widiru83/project-desk-/releases/download/v1.3.4/USER_GUIDE.txt) — Panduan teknis lengkap 14 modul, spesifikasi hardware, dan panduan Copilot.
+- [📄 Catatan Rilis & Changelog (`RELEASE_NOTES.md`)](https://github.com/widiru83/project-desk-/releases/download/v1.3.4/RELEASE_NOTES.md) — Catatan rilis resmi v1.3.4, matriks fitur, dan detail arsitektur offline.
+- [📄 Laporan Uji Integrasi Sistem (`release-notes.html`)](https://github.com/widiru83/project-desk-/releases/download/v1.3.4/release-notes.html) — Laporan resmi pengujian integrasi sistem (57 skenario uji, 100% LULUS).
 
 ---
 
@@ -223,7 +224,7 @@ Untuk konsultasi kebutuhan dan penawaran biaya kustomisasi:
 ## 📬 Kontak & Informasi Pengembang
 - **Pengembang:** WIDIRU STUDIO
 - **Email:** `widi.raspito@outlook.com`
-- **Web Interactive Demo:** [https://widiru83.github.io/project-desk-demo/](https://widiru83.github.io/project-desk-demo/)
+- **Web Interactive Demo:** [https://widiru83.github.io/project-desk-web/](https://widiru83.github.io/project-desk-web/)
 
 ---
 
